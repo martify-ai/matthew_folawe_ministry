@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Connection Portal - Matthew Folawe Ministry</title>
+    <meta name="description" content="Join Matthew Folawe's live sessions, community meetings, and interactive events. Real-time access to spiritual formation and digital empowerment." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="icon" type="image/x-icon" href="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=32&h=32&fit=crop&crop=face" />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fmatthewfo5378back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-border">
+        <div class="container-max px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="font-headline text-lg font-bold text-primary">Matthew Folawe</h1>
+                        <p class="text-xs text-text-secondary">Ministry</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="revival_landing_hub.html" class="text-text-secondary hover:text-primary transition-colors">Home</a>
+                    <a href="youth_revival_labour_central.html" class="text-text-secondary hover:text-primary transition-colors">Revival Labour</a>
+                    <a href="matthew_ai_creators_academy.html" class="text-text-secondary hover:text-primary transition-colors">AI Creators</a>
+                    <a href="teaching_archive.html" class="text-text-secondary hover:text-primary transition-colors">Teachings</a>
+                    <a href="live_connection_portal.html" class="text-primary font-medium border-b-2 border-primary pb-1">Live Portal</a>
+                    <a href="kingdom_impact_gallery.html" class="text-text-secondary hover:text-primary transition-colors">Impact Gallery</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 rounded-lg hover:bg-surface transition-colors" onclick="toggleMobileMenu()">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="hidden md:hidden py-4 border-t border-border">
+                <div class="flex flex-col space-y-3">
+                    <a href="revival_landing_hub.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Home</a>
+                    <a href="youth_revival_labour_central.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Revival Labour</a>
+                    <a href="matthew_ai_creators_academy.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">AI Creators</a>
+                    <a href="teaching_archive.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Teachings</a>
+                    <a href="live_connection_portal.html" class="text-primary font-medium px-2 py-1">Live Portal</a>
+                    <a href="kingdom_impact_gallery.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Impact Gallery</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Live Status Hero -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 hero-gradient"></div>
+        
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="white" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#grid)"/>
+            </svg>
+        </div>
+
+        <!-- Live Status Panel -->
+        <div class="relative z-10 bg-white/10 backdrop-blur-md rounded-3xl border border-white/20 p-8 md:p-12 max-w-4xl mx-4">
+            <div class="text-center space-y-8">
+                <!-- Live Status Indicator -->
+                <div class="flex items-center justify-center space-x-3 mb-6">
+                    <div class="w-4 h-4 bg-success rounded-full animate-pulse"></div>
+                    <span class="text-white font-cta font-semibold text-lg">LIVE NOW</span>
+                </div>
+
+                <!-- Main Headline -->
+                <div class="space-y-4">
+                    <h1 class="font-headline text-4xl md:text-6xl font-bold text-white leading-tight">
+                        Join the <span class="text-accent">Live</span><br />
+                        Kingdom Connection
+                    </h1>
+                    <p class="text-xl md:text-2xl text-white/90 max-w-2xl mx-auto">
+                        Real-time access to teachings, community, and divine encounters across all platforms.
+                    </p>
+                </div>
+
+                <!-- Current Session Info -->
+                <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-6 max-w-2xl mx-auto">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-headline text-xl font-semibold text-white">Current Session</h3>
+                        <div class="flex items-center space-x-2 text-accent">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <span class="font-semibold">247 participants</span>
+                        </div>
+                    </div>
+                    <h4 class="text-white font-semibold text-lg mb-2">Revival Fire: Preparing for Kingdom Impact</h4>
+                    <p class="text-white/80 mb-4">Deep dive into spiritual preparation for the next generation of kingdom leaders.</p>
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <button class="btn-accent flex-1 flex items-center justify-center space-x-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <span>Join Zoom Session</span>
+                        </button>
+                        <button class="bg-white/20 text-white px-6 py-3 rounded-lg font-cta font-semibold hover:bg-white/30 transition-all duration-300 border border-white/30 flex items-center justify-center space-x-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <span>Join Telegram</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Action Button -->
+        <div class="fixed bottom-6 right-6 z-40">
+            <button class="w-16 h-16 bg-accent text-primary rounded-full shadow-strong flex items-center justify-center hover:scale-110 transition-transform duration-300">
+                <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8 5v14l11-7z"/>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Platform Status Dashboard -->
+    <section class="section-padding bg-surface">
+        <div class="container-max">
+            <div class="text-center mb-12">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Multi-Platform Live Access
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Connect instantly across all our active platforms. Real-time status and one-click access to join any session.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Zoom Sessions -->
+                <div class="card group hover:scale-105 transition-all duration-300 border-l-4 border-success">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M3.5 6A1.5 1.5 0 0 1 5 4.5h14A1.5 1.5 0 0 1 20.5 6v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V6zM5 6v12h14V6H5z"/>
+                                        <path d="M8 9l4 3-4 3V9z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-headline text-lg font-semibold text-primary">Zoom Sessions</h3>
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-2 h-2 bg-success rounded-full animate-pulse"></div>
+                                        <span class="text-sm text-success font-medium">Live Now</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="bg-success/10 text-success px-3 py-1 rounded-full text-sm font-semibold">247 active</span>
+                        </div>
+                        <p class="text-text-secondary">Interactive teaching sessions with Q&A, breakout rooms, and screen sharing.</p>
+                        <button class="btn-primary w-full">Join Zoom Room</button>
+                    </div>
+                </div>
+
+                <!-- Telegram Voice -->
+                <div class="card group hover:scale-105 transition-all duration-300 border-l-4 border-warning">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-500 rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-headline text-lg font-semibold text-primary">Telegram Voice</h3>
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-2 h-2 bg-warning rounded-full"></div>
+                                        <span class="text-sm text-warning font-medium">Scheduled</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="bg-warning/10 text-warning px-3 py-1 rounded-full text-sm font-semibold">Next: 2h</span>
+                        </div>
+                        <p class="text-text-secondary">Community voice chats for prayer, discussion, and spontaneous ministry moments.</p>
+                        <button class="btn-secondary w-full">Join Telegram</button>
+                    </div>
+                </div>
+
+                <!-- YouTube Live -->
+                <div class="card group hover:scale-105 transition-all duration-300 border-l-4 border-error">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-gradient-to-br from-red-500 to-red-600 rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-headline text-lg font-semibold text-primary">YouTube Live</h3>
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-2 h-2 bg-text-secondary rounded-full"></div>
+                                        <span class="text-sm text-text-secondary font-medium">Offline</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="bg-text-secondary/10 text-text-secondary px-3 py-1 rounded-full text-sm font-semibold">1.2K subs</span>
+                        </div>
+                        <p class="text-text-secondary">Public teaching streams with live chat, super thanks, and global reach.</p>
+                        <button class="bg-surface text-text-secondary px-6 py-3 rounded-lg font-cta font-medium w-full cursor-not-allowed">Stream Offline</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Calendar -->
+    <section class="section-padding">
+        <div class="container-max">
+            <div class="text-center mb-12">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Upcoming Kingdom Events
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Never miss a moment of spiritual formation. Pre-register for sessions and get automatic reminders.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Featured Event -->
+                <div class="card bg-gradient-to-br from-primary to-secondary text-white relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -translate-y-16 translate-x-16"></div>
+                    <div class="relative z-10 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-accent text-primary px-3 py-1 rounded-full text-sm font-semibold">Featured</span>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold">Jan 15</div>
+                                <div class="text-sm text-white/80">2025</div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-2xl font-bold mb-2">Revival Fire Conference 2025</h3>
+                            <p class="text-white/90 mb-4">Three days of intensive spiritual formation, prophetic activation, and kingdom strategy for the next generation.</p>
+                            <div class="grid grid-cols-2 gap-4 mb-4">
+                                <div class="text-center bg-white/10 rounded-lg p-3">
+                                    <div class="text-lg font-bold">7:00 PM</div>
+                                    <div class="text-sm text-white/80">WAT</div>
+                                </div>
+                                <div class="text-center bg-white/10 rounded-lg p-3">
+                                    <div class="text-lg font-bold">247</div>
+                                    <div class="text-sm text-white/80">Registered</div>
+                                </div>
+                            </div>
+                            <div class="flex space-x-3">
+                                <button class="btn-accent flex-1">Register Now</button>
+                                <button class="bg-white/20 text-white px-4 py-3 rounded-lg hover:bg-white/30 transition-colors">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event List -->
+                <div class="space-y-4">
+                    <!-- Event 1 -->
+                    <div class="card hover:shadow-strong transition-all duration-300">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-center min-w-0">
+                                <div class="text-2xl font-bold text-primary">11</div>
+                                <div class="text-sm text-text-secondary">Jan</div>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-headline text-lg font-semibold text-primary mb-1">AI for Kingdom Business</h4>
+                                <p class="text-text-secondary text-sm mb-2">Learn how to integrate AI tools into your ministry and business for maximum kingdom impact.</p>
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span>7:00 PM WAT</span>
+                                    <span>•</span>
+                                    <span>89 attending</span>
+                                </div>
+                            </div>
+                            <button class="btn-primary">Join</button>
+                        </div>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="card hover:shadow-strong transition-all duration-300">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-center min-w-0">
+                                <div class="text-2xl font-bold text-primary">13</div>
+                                <div class="text-sm text-text-secondary">Jan</div>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-headline text-lg font-semibold text-primary mb-1">Prayer & Fasting Breakthrough</h4>
+                                <p class="text-text-secondary text-sm mb-2">Corporate prayer session focusing on breakthrough for the new year and kingdom advancement.</p>
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span>6:00 AM WAT</span>
+                                    <span>•</span>
+                                    <span>156 attending</span>
+                                </div>
+                            </div>
+                            <button class="btn-secondary">Register</button>
+                        </div>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="card hover:shadow-strong transition-all duration-300">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-center min-w-0">
+                                <div class="text-2xl font-bold text-primary">18</div>
+                                <div class="text-sm text-text-secondary">Jan</div>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-headline text-lg font-semibold text-primary mb-1">Youth Leadership Summit</h4>
+                                <p class="text-text-secondary text-sm mb-2">Equipping the next generation with leadership skills for church and marketplace ministry.</p>
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span>3:00 PM WAT</span>
+                                    <span>•</span>
+                                    <span>203 attending</span>
+                                </div>
+                            </div>
+                            <button class="btn-accent">Register</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Feeds -->
+    <section class="section-padding bg-surface">
+        <div class="container-max">
+            <div class="text-center mb-12">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Live Community Pulse
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Stay connected with real-time community activity, prayer requests, and kingdom celebrations.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Telegram Feed -->
+                <div class="card">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-headline text-lg font-semibold text-primary">Telegram Community</h3>
+                                <div class="flex items-center space-x-2">
+                                    <div class="w-2 h-2 bg-success rounded-full animate-pulse"></div>
+                                    <span class="text-sm text-success">2,847 members active</span>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://t.me/matthewfolawe" class="btn-primary">Join Chat</a>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Message 1 -->
+                        <div class="bg-primary/5 rounded-lg p-4">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <img src="https://images.pixabay.com/photo-2016/11/21/12/42/beard-1845166_1280.jpg" alt="David O." class="w-8 h-8 rounded-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                                <div>
+                                    <span class="font-semibold text-primary">David O.</span>
+                                    <span class="text-sm text-text-secondary ml-2">2 min ago</span>
+                                </div>
+                            </div>
+                            <p class="text-text-secondary">Just finished the AI training session! Already implementing what I learned in my ministry. Thank you Matthew! 🔥</p>
+                        </div>
+
+                        <!-- Message 2 -->
+                        <div class="bg-accent/5 rounded-lg p-4">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Grace A." class="w-8 h-8 rounded-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                                <div>
+                                    <span class="font-semibold text-primary">Grace A.</span>
+                                    <span class="text-sm text-text-secondary ml-2">5 min ago</span>
+                                </div>
+                            </div>
+                            <p class="text-text-secondary">Prayer request: Believing God for breakthrough in my new kingdom business venture. Please agree with me! 🙏</p>
+                        </div>
+
+                        <!-- Message 3 -->
+                        <div class="bg-secondary/5 rounded-lg p-4">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                                    <span class="text-white text-sm font-semibold">MF</span>
+                                </div>
+                                <div>
+                                    <span class="font-semibold text-primary">Matthew Folawe</span>
+                                    <span class="bg-accent/20 text-accent px-2 py-0.5 rounded text-xs ml-2">Admin</span>
+                                    <span class="text-sm text-text-secondary ml-2">8 min ago</span>
+                                </div>
+                            </div>
+                            <p class="text-text-secondary">Reminder: Tomorrow's session on "Kingdom Entrepreneurship" starts at 7 PM WAT. Come with your questions ready!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prayer Wall -->
+                <div class="card">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-gradient-to-br from-accent to-accent-600 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-headline text-lg font-semibold text-primary">Prayer Wall</h3>
+                                <span class="text-sm text-text-secondary">Community prayer requests</span>
+                            </div>
+                        </div>
+                        <button class="btn-accent">Submit Request</button>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Prayer Request 1 -->
+                        <div class="border border-border rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="font-semibold text-primary">Emmanuel K.</span>
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-sm text-text-secondary">12 prayers</span>
+                                    <button class="text-accent hover:text-accent-600 transition-colors">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="text-text-secondary text-sm">Praying for wisdom in my new role as youth pastor. Need divine guidance for leading the next generation.</p>
+                            <div class="flex items-center space-x-2 mt-2">
+                                <span class="bg-success/10 text-success px-2 py-1 rounded text-xs">Answered</span>
+                                <span class="text-xs text-text-secondary">2 days ago</span>
+                            </div>
+                        </div>
+
+                        <!-- Prayer Request 2 -->
+                        <div class="border border-border rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="font-semibold text-primary">Sarah M.</span>
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-sm text-text-secondary">8 prayers</span>
+                                    <button class="text-accent hover:text-accent-600 transition-colors">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="text-text-secondary text-sm">Believing for financial breakthrough to launch my AI-powered ministry platform. Trusting God's timing!</p>
+                            <div class="flex items-center space-x-2 mt-2">
+                                <span class="bg-warning/10 text-warning px-2 py-1 rounded text-xs">Active</span>
+                                <span class="text-xs text-text-secondary">1 hour ago</span>
+                            </div>
+                        </div>
+
+                        <!-- Prayer Request 3 -->
+                        <div class="border border-border rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="font-semibold text-primary">Michael T.</span>
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-sm text-text-secondary">15 prayers</span>
+                                    <button class="text-accent hover:text-accent-600 transition-colors">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="text-text-secondary text-sm">Healing for my mother and strength for our family during this challenging season. Thank you for your prayers.</p>
+                            <div class="flex items-center space-x-2 mt-2">
+                                <span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs">Urgent</span>
+                                <span class="text-xs text-text-secondary">3 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Q&A Section -->
+    <section class="section-padding">
+        <div class="container-max">
+            <div class="text-center mb-12">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Interactive Q&A Hub
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Submit questions during live sessions and get real-time responses. Community voting helps prioritize the most important questions.
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <!-- Question Submission -->
+                <div class="card mb-8">
+                    <h3 class="font-headline text-xl font-semibold text-primary mb-4">Submit Your Question</h3>
+                    <div class="space-y-4">
+                        <textarea class="input-field h-24 resize-none" placeholder="What would you like to ask Matthew during the next live session?"></textarea>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <label class="flex items-center space-x-2">
+                                    <input type="checkbox" class="rounded border-border text-primary focus:ring-primary" />
+                                    <span class="text-sm text-text-secondary">Anonymous submission</span>
+                                </label>
+                                <select class="text-sm border border-border rounded px-3 py-1">
+                                    <option>General Ministry</option>
+                                    <option>AI & Technology</option>
+                                    <option>Youth Leadership</option>
+                                    <option>Prayer & Spirituality</option>
+                                </select>
+                            </div>
+                            <button class="btn-primary">Submit Question</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Popular Questions -->
+                <div class="space-y-4">
+                    <h3 class="font-headline text-xl font-semibold text-primary">Popular Questions This Week</h3>
+                    
+                    <!-- Question 1 -->
+                    <div class="card hover:shadow-strong transition-all duration-300">
+                        <div class="flex items-start space-x-4">
+                            <div class="text-center min-w-0">
+                                <button class="w-8 h-8 bg-accent/10 text-accent rounded-lg flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M7 14l5-5 5 5z"/>
+                                    </svg>
+                                </button>
+                                <div class="text-sm font-semibold text-accent mt-1">23</div>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-semibold text-primary mb-2">How do I balance spiritual growth with learning AI skills?</h4>
+                                <p class="text-text-secondary text-sm mb-3">I want to grow in both areas but sometimes feel like I'm spreading myself too thin. Any practical advice?</p>
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span>Asked by David K.</span>
+                                    <span>•</span>
+                                    <span>2 days ago</span>
+                                    <span class="bg-success/10 text-success px-2 py-1 rounded">Answered</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="card hover:shadow-strong transition-all duration-300">
+                        <div class="flex items-start space-x-4">
+                            <div class="text-center min-w-0">
+                                <button class="w-8 h-8 bg-accent/10 text-accent rounded-lg flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M7 14l5-5 5 5z"/>
+                                    </svg>
+                                </button>
+                                <div class="text-sm font-semibold text-accent mt-1">18</div>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-semibold text-primary mb-2">What's the best way to start a kingdom business using AI?</h4>
+                                <p class="text-text-secondary text-sm mb-3">I have some AI skills but don't know how to turn them into a business that honors God and serves others.</p>
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span>Asked by Grace M.</span>
+                                    <span>•</span>
+                                    <span>1 day ago</span>
+                                    <span class="bg-warning/10 text-warning px-2 py-1 rounded">Pending</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="card hover:shadow-strong transition-all duration-300">
+                        <div class="flex items-start space-x-4">
+                            <div class="text-center min-w-0">
+                                <button class="w-8 h-8 bg-accent/10 text-accent rounded-lg flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M7 14l5-5 5 5z"/>
+                                    </svg>
+                                </button>
+                                <div class="text-sm font-semibold text-accent mt-1">15</div>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-semibold text-primary mb-2">How can I convince my church to embrace technology in ministry?</h4>
+                                <p class="text-text-secondary text-sm mb-3">My leadership is hesitant about using AI and digital tools. How do I help them see the kingdom potential?</p>
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span>Asked by Samuel O.</span>
+                                    <span>•</span>
+                                    <span>3 hours ago</span>
+                                    <span class="bg-primary/10 text-primary px-2 py-1 rounded">New</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white section-padding">
+        <div class="container-max">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <!-- Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-accent rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-lg font-bold">Matthew Folawe</h3>
+                            <p class="text-sm text-white/80">Ministry</p>
+                        </div>
+                    </div>
+                    <p class="text-white/80 text-sm">
+                        Where Revival meets Revolution. Bridging ancient anointing with modern impact for the next generation.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <div class="space-y-2 text-sm">
+                        <a href="revival_landing_hub.html" class="text-white/80 hover:text-accent transition-colors block">Home</a>
+                        <a href="youth_revival_labour_central.html" class="text-white/80 hover:text-accent transition-colors block">Revival Labour</a>
+                        <a href="matthew_ai_creators_academy.html" class="text-white/80 hover:text-accent transition-colors block">AI Creators</a>
+                        <a href="teaching_archive.html" class="text-white/80 hover:text-accent transition-colors block">Teachings</a>
+                    </div>
+                </div>
+
+                <!-- Community -->
+                <div>
+                    <h4 class="font-semibold mb-4">Community</h4>
+                    <div class="space-y-2 text-sm">
+                        <a href="https://t.me/matthewfolawe" class="text-white/80 hover:text-accent transition-colors block">Telegram</a>
+                        <a href="https://whatsapp.com/channel/matthewfolawe" class="text-white/80 hover:text-accent transition-colors block">WhatsApp</a>
+                        <a href="live_connection_portal.html" class="text-white/80 hover:text-accent transition-colors block">Live Portal</a>
+                        <a href="kingdom_impact_gallery.html" class="text-white/80 hover:text-accent transition-colors block">Impact Gallery</a>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <div class="space-y-2 text-sm">
+                        <p class="text-white/80">Email: hello@matthewfolawe.com</p>
+                        <p class="text-white/80">Phone: +234 (0) 123 456 7890</p>
+                        <div class="flex space-x-3 mt-4">
+                            <a href="https://instagram.com/matthewfolawe" class="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                            <a href="https://youtube.com/@matthewfolawe" class="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 pt-8 text-center">
+                <p class="text-white/60 text-sm">
+                    © 2025 Matthew Folawe Ministry. All Rights Reserved. | Revival meets Revolution
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card, section').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Live status updates (simulated)
+        function updateLiveStatus() {
+            const statusElements = document.querySelectorAll('[data-live-status]');
+            statusElements.forEach(element => {
+                // Simulate real-time updates
+                const isLive = Math.random() > 0.7;
+                const indicator = element.querySelector('.animate-pulse');
+                const text = element.querySelector('span');
+                
+                if (isLive && indicator) {
+                    indicator.classList.add('bg-success');
+                    indicator.classList.remove('bg-warning', 'bg-text-secondary');
+                    if (text) text.textContent = 'Live Now';
+                }
+            });
+        }
+
+        // Update status every 30 seconds
+        setInterval(updateLiveStatus, 30000);
+
+        // Question voting functionality
+        document.querySelectorAll('[data-vote-btn]').forEach(button => {
+            button.addEventListener('click', function() {
+                const countElement = this.parentElement.querySelector('[data-vote-count]');
+                if (countElement) {
+                    let count = parseInt(countElement.textContent);
+                    count += 1;
+                    countElement.textContent = count;
+                    
+                    // Visual feedback
+                    this.classList.add('bg-accent', 'text-primary');
+                    this.classList.remove('bg-accent/10', 'text-accent');
+                }
+            });
+        });
+
+        // Prayer request heart functionality
+        document.querySelectorAll('[data-prayer-btn]').forEach(button => {
+            button.addEventListener('click', function() {
+                this.classList.toggle('text-accent');
+                this.classList.toggle('text-accent-600');
+                
+                // Update prayer count
+                const countElement = this.parentElement.querySelector('span');
+                if (countElement) {
+                    let count = parseInt(countElement.textContent.split(' ')[0]);
+                    count += this.classList.contains('text-accent-600') ? 1 : -1;
+                    countElement.textContent = `${count} prayers`;
+                }
+            });
+        });
+    </script>
+</body>
+</html>

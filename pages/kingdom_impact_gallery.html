@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kingdom Impact Gallery - Matthew Folawe Ministry</title>
+    <meta name="description" content="Witness the transformation stories and measurable ministry outcomes from Matthew Folawe's dual-track approach to spiritual formation and digital empowerment." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="icon" type="image/x-icon" href="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=32&h=32&fit=crop&crop=face" />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fmatthewfo5378back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-border">
+        <div class="container-max px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="font-headline text-lg font-bold text-primary">Matthew Folawe</h1>
+                        <p class="text-xs text-text-secondary">Ministry</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="revival_landing_hub.html" class="text-text-secondary hover:text-primary transition-colors">Home</a>
+                    <a href="youth_revival_labour_central.html" class="text-text-secondary hover:text-primary transition-colors">Revival Labour</a>
+                    <a href="matthew_ai_creators_academy.html" class="text-text-secondary hover:text-primary transition-colors">AI Creators</a>
+                    <a href="teaching_archive.html" class="text-text-secondary hover:text-primary transition-colors">Teachings</a>
+                    <a href="live_connection_portal.html" class="text-text-secondary hover:text-primary transition-colors">Live Portal</a>
+                    <a href="kingdom_impact_gallery.html" class="text-primary font-medium border-b-2 border-primary pb-1">Impact Gallery</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 rounded-lg hover:bg-surface transition-colors" onclick="toggleMobileMenu()">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="hidden md:hidden py-4 border-t border-border">
+                <div class="flex flex-col space-y-3">
+                    <a href="revival_landing_hub.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Home</a>
+                    <a href="youth_revival_labour_central.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Revival Labour</a>
+                    <a href="matthew_ai_creators_academy.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">AI Creators</a>
+                    <a href="teaching_archive.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Teachings</a>
+                    <a href="live_connection_portal.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Live Portal</a>
+                    <a href="kingdom_impact_gallery.html" class="text-primary font-medium px-2 py-1">Impact Gallery</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Impact Metrics -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 hero-gradient"></div>
+        
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="white" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#grid)"/>
+            </svg>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 text-center text-white max-w-6xl mx-4">
+            <div class="space-y-8">
+                <!-- Main Headline -->
+                <div class="space-y-4">
+                    <h1 class="font-headline text-4xl md:text-6xl font-bold leading-tight">
+                        Kingdom Impact<br />
+                        <span class="text-accent">Stories</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
+                        Real transformation. Measurable outcomes. Lives changed through the power of revival and digital innovation.
+                    </p>
+                </div>
+
+                <!-- Animated Metrics -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12">
+                    <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20">
+                        <div class="text-3xl md:text-4xl font-bold text-accent mb-2" id="counter1">0</div>
+                        <div class="text-sm md:text-base text-white/80">Community Members</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20">
+                        <div class="text-3xl md:text-4xl font-bold text-accent mb-2" id="counter2">0</div>
+                        <div class="text-sm md:text-base text-white/80">AI Projects Completed</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20">
+                        <div class="text-3xl md:text-4xl font-bold text-accent mb-2" id="counter3">0</div>
+                        <div class="text-sm md:text-base text-white/80">Spiritual Breakthroughs</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20">
+                        <div class="text-3xl md:text-4xl font-bold text-accent mb-2" id="counter4">0</div>
+                        <div class="text-sm md:text-base text-white/80">Kingdom Businesses</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce-gentle">
+            <svg class="w-6 h-6 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Filter and Search Section -->
+    <section class="section-padding bg-surface">
+        <div class="container-max">
+            <div class="text-center mb-12">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Transformation Stories
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Filter by category to explore specific types of kingdom impact and spiritual breakthrough.
+                </p>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="flex flex-col md:flex-row gap-4 items-center justify-between mb-12">
+                <!-- Category Filters -->
+                <div class="flex flex-wrap gap-3">
+                    <button onclick="filterStories('all')" class="filter-btn active" data-filter="all">
+                        All Stories
+                    </button>
+                    <button onclick="filterStories('spiritual')" class="filter-btn" data-filter="spiritual">
+                        Spiritual Growth
+                    </button>
+                    <button onclick="filterStories('technical')" class="filter-btn" data-filter="technical">
+                        Technical Achievement
+                    </button>
+                    <button onclick="filterStories('kingdom')" class="filter-btn" data-filter="kingdom">
+                        Kingdom Impact
+                    </button>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="relative w-full md:w-80">
+                    <input type="text" id="searchInput" placeholder="Search stories..." class="input-field pr-10" onkeyup="searchStories()" />
+                    <div class="absolute right-3 top-1/2 transform -translate-y-1/2">
+                        <svg class="w-5 h-5 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stories Grid -->
+            <div id="storiesGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Spiritual Growth Story -->
+                <div class="story-card card group hover:shadow-strong transition-all duration-300" data-category="spiritual">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4">
+                        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Sarah's Spiritual Transformation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-semibold">Spiritual Growth</span>
+                            <div class="flex items-center space-x-1 text-accent">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <span class="text-sm">Featured</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-xl font-semibold text-primary mb-2">From Doubt to Discipleship</h3>
+                            <p class="text-text-secondary mb-3">Sarah Adebayo's journey from spiritual confusion to leading prayer meetings in her local church.</p>
+                            <blockquote class="text-sm text-text-secondary italic border-l-4 border-accent pl-4 mb-4">
+                                "The discipleship program didn't just teach me about prayer—it transformed my entire relationship with God. I went from struggling with doubt to training others in intercession."
+                            </blockquote>
+                            <div class="flex items-center justify-between text-sm text-text-secondary">
+                                <span>12 months in program</span>
+                                <span class="text-success">Now leads 3 prayer groups</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Achievement Story -->
+                <div class="story-card card group hover:shadow-strong transition-all duration-300" data-category="technical">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2942&auto=format&fit=crop&ixlib=rb-4.0.3" alt="David's AI Project Success" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-accent/10 text-accent px-3 py-1 rounded-full text-sm font-semibold">Technical Achievement</span>
+                            <div class="flex items-center space-x-1 text-success">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                                <span class="text-sm">Verified</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-xl font-semibold text-primary mb-2">AI-Powered Ministry Platform</h3>
+                            <p class="text-text-secondary mb-3">David Okafor built an automated church management system serving 200+ congregations.</p>
+                            <div class="bg-surface rounded-lg p-3 mb-4">
+                                <div class="grid grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <span class="text-text-secondary">Monthly Revenue:</span>
+                                        <div class="font-semibold text-success">$18,500</div>
+                                    </div>
+                                    <div>
+                                        <span class="text-text-secondary">Churches Served:</span>
+                                        <div class="font-semibold text-primary">247</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <blockquote class="text-sm text-text-secondary italic border-l-4 border-accent pl-4">
+                                "The AI training gave me both the technical skills and kingdom mindset to build technology that truly serves the church."
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kingdom Impact Story -->
+                <div class="story-card card group hover:shadow-strong transition-all duration-300" data-category="kingdom">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4">
+                        <img src="https://images.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg" alt="Grace's Kingdom Business" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-sm font-semibold">Kingdom Impact</span>
+                            <div class="flex items-center space-x-1 text-primary">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                                </svg>
+                                <span class="text-sm">Kingdom Business</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-xl font-semibold text-primary mb-2">Digital Discipleship Network</h3>
+                            <p class="text-text-secondary mb-3">Grace Adebayo launched a platform connecting young believers globally for mentorship and growth.</p>
+                            <div class="bg-surface rounded-lg p-3 mb-4">
+                                <div class="grid grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <span class="text-text-secondary">Active Users:</span>
+                                        <div class="font-semibold text-primary">12,847</div>
+                                    </div>
+                                    <div>
+                                        <span class="text-text-secondary">Countries:</span>
+                                        <div class="font-semibold text-secondary">34</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <blockquote class="text-sm text-text-secondary italic border-l-4 border-accent pl-4">
+                                "Combining spiritual formation with digital innovation created something I never imagined—a global discipleship movement."
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Stories -->
+                <div class="story-card card group hover:shadow-strong transition-all duration-300" data-category="spiritual">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Michael's Prayer Ministry" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-semibold">Spiritual Growth</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-xl font-semibold text-primary mb-2">Breakthrough in Intercession</h3>
+                            <p class="text-text-secondary mb-3">Michael Okonkwo discovered his calling in prophetic intercession through the revival labour program.</p>
+                            <blockquote class="text-sm text-text-secondary italic border-l-4 border-accent pl-4 mb-4">
+                                "I went from 10-minute prayers to leading 3-hour intercession sessions. The anointing training changed everything."
+                            </blockquote>
+                            <div class="text-sm text-text-secondary">
+                                <span class="text-success">Now leads intercession team of 45 members</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="story-card card group hover:shadow-strong transition-all duration-300" data-category="technical">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4">
+                        <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Esther's AI Innovation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-accent/10 text-accent px-3 py-1 rounded-full text-sm font-semibold">Technical Achievement</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-xl font-semibold text-primary mb-2">AI Bible Study Assistant</h3>
+                            <p class="text-text-secondary mb-3">Esther Nwankwo created an AI-powered Bible study tool used by over 5,000 students globally.</p>
+                            <div class="bg-surface rounded-lg p-3 mb-4">
+                                <div class="text-sm">
+                                    <span class="text-text-secondary">Monthly Active Users:</span>
+                                    <div class="font-semibold text-primary">5,247</div>
+                                </div>
+                            </div>
+                            <blockquote class="text-sm text-text-secondary italic border-l-4 border-accent pl-4">
+                                "The AI training helped me build technology that makes Scripture more accessible to my generation."
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="story-card card group hover:shadow-strong transition-all duration-300" data-category="kingdom">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Joshua's Ministry Network" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-sm font-semibold">Kingdom Impact</span>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-xl font-semibold text-primary mb-2">Youth Ministry Multiplication</h3>
+                            <p class="text-text-secondary mb-3">Joshua Emeka planted 12 youth revival centers across West Africa using digital discipleship methods.</p>
+                            <div class="bg-surface rounded-lg p-3 mb-4">
+                                <div class="grid grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <span class="text-text-secondary">Centers Planted:</span>
+                                        <div class="font-semibold text-primary">12</div>
+                                    </div>
+                                    <div>
+                                        <span class="text-text-secondary">Youth Reached:</span>
+                                        <div class="font-semibold text-secondary">2,847</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <blockquote class="text-sm text-text-secondary italic border-l-4 border-accent pl-4">
+                                "The dual training in spiritual formation and digital tools equipped me to multiply ministry beyond what I thought possible."
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Reach Visualization -->
+    <section class="section-padding">
+        <div class="container-max">
+            <div class="text-center mb-12">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Global Kingdom Impact
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Our community spans continents, with members actively transforming their local communities through spiritual formation and digital innovation.
+                </p>
+            </div>
+
+            <!-- World Map Visualization -->
+            <div class="relative bg-gradient-to-br from-primary/5 to-secondary/5 rounded-3xl p-8 mb-12">
+                <div class="aspect-video bg-white rounded-2xl overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Global Ministry Reach" class="w-full h-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    
+                    <!-- Location Markers -->
+                    <div class="absolute inset-0">
+                        <!-- Nigeria -->
+                        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                            <div class="w-4 h-4 bg-accent rounded-full animate-pulse"></div>
+                            <div class="absolute -top-8 -left-8 bg-primary text-white px-2 py-1 rounded text-xs whitespace-nowrap">
+                                Nigeria: 1,247 members
+                            </div>
+                        </div>
+                        
+                        <!-- Ghana -->
+                        <div class="absolute top-1/2 left-[45%] transform -translate-x-1/2 -translate-y-1/2">
+                            <div class="w-3 h-3 bg-secondary rounded-full animate-pulse"></div>
+                            <div class="absolute -top-8 -left-6 bg-secondary text-white px-2 py-1 rounded text-xs whitespace-nowrap">
+                                Ghana: 423 members
+                            </div>
+                        </div>
+                        
+                        <!-- Kenya -->
+                        <div class="absolute top-[45%] left-[55%] transform -translate-x-1/2 -translate-y-1/2">
+                            <div class="w-3 h-3 bg-accent rounded-full animate-pulse"></div>
+                            <div class="absolute -top-8 -left-6 bg-accent text-primary px-2 py-1 rounded text-xs whitespace-nowrap">
+                                Kenya: 312 members
+                            </div>
+                        </div>
+                        
+                        <!-- USA -->
+                        <div class="absolute top-[35%] left-[25%] transform -translate-x-1/2 -translate-y-1/2">
+                            <div class="w-3 h-3 bg-primary rounded-full animate-pulse"></div>
+                            <div class="absolute -top-8 -left-6 bg-primary text-white px-2 py-1 rounded text-xs whitespace-nowrap">
+                                USA: 189 members
+                            </div>
+                        </div>
+                        
+                        <!-- UK -->
+                        <div class="absolute top-[30%] left-[48%] transform -translate-x-1/2 -translate-y-1/2">
+                            <div class="w-2 h-2 bg-secondary rounded-full animate-pulse"></div>
+                            <div class="absolute -top-8 -left-4 bg-secondary text-white px-2 py-1 rounded text-xs whitespace-nowrap">
+                                UK: 156 members
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Global Stats -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-8">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary mb-1">34</div>
+                        <div class="text-sm text-text-secondary">Countries</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-secondary mb-1">127</div>
+                        <div class="text-sm text-text-secondary">Cities</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-accent mb-1">23</div>
+                        <div class="text-sm text-text-secondary">Languages</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary mb-1">89%</div>
+                        <div class="text-sm text-text-secondary">Active Engagement</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ministry Partner Endorsements -->
+    <section class="section-padding bg-surface">
+        <div class="container-max">
+            <div class="text-center mb-12">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Ministry Leader Endorsements
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Established Christian leaders recognize the unique value of Matthew's dual-track ministry approach.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Endorsement 1 -->
+                <div class="card bg-gradient-to-br from-primary/5 to-secondary/5 border border-primary/10">
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg" alt="Pastor Johnson Adeyemi" class="w-16 h-16 rounded-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div>
+                                <h4 class="font-semibold text-primary">Pastor Johnson Adeyemi</h4>
+                                <p class="text-sm text-text-secondary">Senior Pastor, Victory Christian Center</p>
+                                <p class="text-xs text-text-secondary">25+ years ministry experience</p>
+                            </div>
+                        </div>
+                        <blockquote class="text-text-secondary italic">
+                            "Matthew's approach to combining deep spiritual formation with cutting-edge technology training is exactly what this generation needs. I've seen the fruit in the young people from his programs—they're both spiritually mature and digitally empowered."
+                        </blockquote>
+                        <div class="flex items-center space-x-2 text-sm text-accent">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <span>Verified Ministry Leader</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Endorsement 2 -->
+                <div class="card bg-gradient-to-br from-accent/5 to-primary/5 border border-accent/10">
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Dr. Grace Okafor" class="w-16 h-16 rounded-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div>
+                                <h4 class="font-semibold text-primary">Dr. Grace Okafor</h4>
+                                <p class="text-sm text-text-secondary">Director, African Youth Ministry Network</p>
+                                <p class="text-xs text-text-secondary">PhD in Christian Education</p>
+                            </div>
+                        </div>
+                        <blockquote class="text-text-secondary italic">
+                            "The transformation I've witnessed in young people who've gone through Matthew's programs is remarkable. They emerge as both spiritual leaders and digital innovators, perfectly positioned to impact their generation for the kingdom."
+                        </blockquote>
+                        <div class="flex items-center space-x-2 text-sm text-accent">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <span>Academic Endorsement</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Testimonials Section -->
+    <section class="section-padding">
+        <div class="container-max">
+            <div class="text-center mb-12">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Video Testimonials
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Hear directly from students about their transformation journey through our dual-track ministry approach.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Video Testimonial 1 -->
+                <div class="card group hover:shadow-strong transition-all duration-300">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4 bg-gradient-to-br from-primary/10 to-secondary/10 flex items-center justify-center relative">
+                        <div class="absolute inset-0 bg-black/20"></div>
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Samuel's Video Testimony" class="w-full h-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <button class="w-16 h-16 bg-accent rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <svg class="w-6 h-6 text-primary ml-1" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="font-headline text-lg font-semibold text-primary">Samuel's Transformation Story</h3>
+                        <p class="text-text-secondary text-sm">From struggling student to successful AI entrepreneur and prayer leader - Samuel shares his complete journey.</p>
+                        <div class="flex items-center justify-between text-sm text-text-secondary">
+                            <span>8:42 minutes</span>
+                            <span class="bg-success/10 text-success px-2 py-1 rounded">Most Watched</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Testimonial 2 -->
+                <div class="card group hover:shadow-strong transition-all duration-300">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4 bg-gradient-to-br from-accent/10 to-primary/10 flex items-center justify-center relative">
+                        <div class="absolute inset-0 bg-black/20"></div>
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Ruth's Video Testimony" class="w-full h-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <button class="w-16 h-16 bg-accent rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <svg class="w-6 h-6 text-primary ml-1" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="font-headline text-lg font-semibold text-primary">Ruth's Kingdom Business Journey</h3>
+                        <p class="text-text-secondary text-sm">How combining spiritual formation with AI training led to launching a successful kingdom-focused tech company.</p>
+                        <div class="flex items-center justify-between text-sm text-text-secondary">
+                            <span>6:15 minutes</span>
+                            <span class="bg-accent/10 text-accent px-2 py-1 rounded">Recent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimony Submission Portal -->
+    <section class="section-padding bg-surface">
+        <div class="container-max">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                        Share Your Story
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                        Your transformation story could inspire others. Submit your testimony and be part of the kingdom impact gallery.
+                    </p>
+                </div>
+
+                <div class="card bg-gradient-to-br from-primary/5 to-accent/5">
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-text-primary mb-2">Full Name</label>
+                                <input type="text" class="input-field" placeholder="Enter your full name" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-text-primary mb-2">Email Address</label>
+                                <input type="email" class="input-field" placeholder="your.email@example.com" />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-text-primary mb-2">Impact Category</label>
+                            <select class="input-field">
+                                <option value>Select category</option>
+                                <option value="spiritual">Spiritual Growth</option>
+                                <option value="technical">Technical Achievement</option>
+                                <option value="kingdom">Kingdom Impact</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-text-primary mb-2">Your Transformation Story</label>
+                            <textarea rows="6" class="input-field" placeholder="Share your journey - where you started, what you learned, and how you've been transformed..."></textarea>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-text-primary mb-2">Specific Outcomes (Optional)</label>
+                            <textarea rows="3" class="input-field" placeholder="Measurable results, projects launched, people impacted, revenue generated, etc."></textarea>
+                        </div>
+
+                        <div class="flex items-center space-x-3">
+                            <input type="checkbox" id="consent" class="w-4 h-4 text-primary border-border rounded focus:ring-primary" />
+                            <label for="consent" class="text-sm text-text-secondary">
+                                I consent to sharing my story publicly and understand it may be used in ministry materials.
+                            </label>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button type="submit" class="btn-primary flex-1">
+                                Submit My Story
+                            </button>
+                            <button type="button" class="btn-secondary flex-1">
+                                Save as Draft
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Integration -->
+    <section class="section-padding">
+        <div class="container-max">
+            <div class="text-center mb-12">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Community Celebrations
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Real-time updates from our community across all platforms. Join the conversation and celebrate breakthrough moments together.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Telegram Updates -->
+                <div class="card bg-gradient-to-br from-blue-50 to-blue-100 border border-blue-200">
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-blue-500 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-primary">Telegram Community</h3>
+                                <p class="text-sm text-text-secondary">Latest celebrations</p>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="bg-white rounded-lg p-3">
+                                <p class="text-sm text-text-secondary">"Just launched my AI-powered prayer app! Thank you Matthew for the training 🙏"</p>
+                                <p class="text-xs text-text-secondary mt-1">- David O. • 2 hours ago</p>
+                            </div>
+                            <div class="bg-white rounded-lg p-3">
+                                <p class="text-sm text-text-secondary">"Breakthrough in intercession! Led my first 3-hour prayer session today 🔥"</p>
+                                <p class="text-xs text-text-secondary mt-1">- Grace A. • 5 hours ago</p>
+                            </div>
+                        </div>
+                        <a href="https://t.me/matthewfolawe" class="btn-primary w-full text-sm">Join Telegram</a>
+                    </div>
+                </div>
+
+                <!-- WhatsApp Updates -->
+                <div class="card bg-gradient-to-br from-green-50 to-green-100 border border-green-200">
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-green-500 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-primary">WhatsApp Channel</h3>
+                                <p class="text-sm text-text-secondary">Daily inspiration</p>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="bg-white rounded-lg p-3">
+                                <p class="text-sm text-text-secondary">"Today's teaching on 'Digital Discipleship' was life-changing! 💡"</p>
+                                <p class="text-xs text-text-secondary mt-1">- Sarah M. • 1 day ago</p>
+                            </div>
+                            <div class="bg-white rounded-lg p-3">
+                                <p class="text-sm text-text-secondary">"Completed my first AI project! Revenue already at $2K/month 🚀"</p>
+                                <p class="text-xs text-text-secondary mt-1">- Michael K. • 2 days ago</p>
+                            </div>
+                        </div>
+                        <a href="https://whatsapp.com/channel/matthewfolawe" class="btn-secondary w-full text-sm">Join WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Instagram Highlights -->
+                <div class="card bg-gradient-to-br from-accent/10 to-accent/20 border border-accent/20">
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-gradient-to-br from-accent to-accent-600 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-primary">Instagram Stories</h3>
+                                <p class="text-sm text-text-secondary">Visual testimonies</p>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="bg-white rounded-lg p-3">
+                                <p class="text-sm text-text-secondary">"Behind the scenes: Students presenting their AI projects at demo day! 📱"</p>
+                                <p class="text-xs text-text-secondary mt-1">- @matthewfolawe • 3 hours ago</p>
+                            </div>
+                            <div class="bg-white rounded-lg p-3">
+                                <p class="text-sm text-text-secondary">"Prayer session highlights: 200+ youth interceding for revival! 🔥"</p>
+                                <p class="text-xs text-text-secondary mt-1">- @matthewfolawe • 1 day ago</p>
+                            </div>
+                        </div>
+                        <a href="https://instagram.com/matthewfolawe" class="btn-accent w-full text-sm">Follow Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white section-padding">
+        <div class="container-max">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <!-- Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-accent rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-lg font-bold">Matthew Folawe</h3>
+                            <p class="text-sm text-white/80">Ministry</p>
+                        </div>
+                    </div>
+                    <p class="text-white/80 text-sm">
+                        Where Revival meets Revolution. Bridging ancient anointing with modern impact for the next generation.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <div class="space-y-2 text-sm">
+                        <a href="revival_landing_hub.html" class="text-white/80 hover:text-accent transition-colors block">Home</a>
+                        <a href="youth_revival_labour_central.html" class="text-white/80 hover:text-accent transition-colors block">Revival Labour</a>
+                        <a href="matthew_ai_creators_academy.html" class="text-white/80 hover:text-accent transition-colors block">AI Creators</a>
+                        <a href="teaching_archive.html" class="text-white/80 hover:text-accent transition-colors block">Teachings</a>
+                    </div>
+                </div>
+
+                <!-- Community -->
+                <div>
+                    <h4 class="font-semibold mb-4">Community</h4>
+                    <div class="space-y-2 text-sm">
+                        <a href="https://t.me/matthewfolawe" class="text-white/80 hover:text-accent transition-colors block">Telegram</a>
+                        <a href="https://whatsapp.com/channel/matthewfolawe" class="text-white/80 hover:text-accent transition-colors block">WhatsApp</a>
+                        <a href="live_connection_portal.html" class="text-white/80 hover:text-accent transition-colors block">Live Portal</a>
+                        <a href="kingdom_impact_gallery.html" class="text-white/80 hover:text-accent transition-colors block">Impact Gallery</a>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <div class="space-y-2 text-sm">
+                        <p class="text-white/80">Email: hello@matthewfolawe.com</p>
+                        <p class="text-white/80">Phone: +234 (0) 123 456 7890</p>
+                        <div class="flex space-x-3 mt-4">
+                            <a href="https://instagram.com/matthewfolawe" class="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                            <a href="https://youtube.com/@matthewfolawe" class="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 pt-8 text-center">
+                <p class="text-white/60 text-sm">
+                    © 2025 Matthew Folawe Ministry. All Rights Reserved. | Revival meets Revolution
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Animated counters
+        function animateCounter(elementId, targetValue, duration = 2000) {
+            const element = document.getElementById(elementId);
+            const startValue = 0;
+            const increment = targetValue / (duration / 16);
+            let currentValue = startValue;
+
+            const timer = setInterval(() => {
+                currentValue += increment;
+                if (currentValue >= targetValue) {
+                    currentValue = targetValue;
+                    clearInterval(timer);
+                }
+                element.textContent = Math.floor(currentValue).toLocaleString();
+            }, 16);
+        }
+
+        // Initialize counters when page loads
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                animateCounter('counter1', 3247);
+                animateCounter('counter2', 189);
+                animateCounter('counter3', 847);
+                animateCounter('counter4', 67);
+            }, 500);
+        });
+
+        // Filter functionality
+        function filterStories(category) {
+            const stories = document.querySelectorAll('.story-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            // Update active button
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Filter stories
+            stories.forEach(story => {
+                if (category === 'all' || story.dataset.category === category) {
+                    story.style.display = 'block';
+                    story.style.opacity = '0';
+                    setTimeout(() => {
+                        story.style.opacity = '1';
+                    }, 100);
+                } else {
+                    story.style.display = 'none';
+                }
+            });
+        }
+
+        // Search functionality
+        function searchStories() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            const stories = document.querySelectorAll('.story-card');
+
+            stories.forEach(story => {
+                const title = story.querySelector('h3').textContent.toLowerCase();
+                const content = story.querySelector('p').textContent.toLowerCase();
+                const quote = story.querySelector('blockquote')?.textContent.toLowerCase() || '';
+
+                if (title.includes(searchTerm) || content.includes(searchTerm) || quote.includes(searchTerm)) {
+                    story.style.display = 'block';
+                } else {
+                    story.style.display = 'none';
+                }
+            });
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card, section').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+
+    <style>
+        .filter-btn {
+            @apply px-4 py-2 rounded-lg border border-border text-text-secondary hover:text-primary hover:border-primary transition-all duration-300;
+        }
+
+        .filter-btn.active {
+            @apply bg-primary text-white border-primary;
+        }
+
+        .story-card {
+            transition: all 0.3s ease-out;
+        }
+
+        .story-card:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</body>
+</html>

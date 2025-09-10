@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matthew AI Creators Academy - Faith Meets Innovation</title>
+    <meta name="description" content="Bridge faith and AI innovation for kingdom impact. Learn cutting-edge AI skills through biblical principles with Matthew Folawe's pioneering digital ministry approach." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="icon" type="image/x-icon" href="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=32&h=32&fit=crop&crop=face" />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fmatthewfo5378back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-border">
+        <div class="container-max px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="font-headline text-lg font-bold text-primary">Matthew Folawe</h1>
+                        <p class="text-xs text-text-secondary">Ministry</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="revival_landing_hub.html" class="text-text-secondary hover:text-primary transition-colors">Home</a>
+                    <a href="youth_revival_labour_central.html" class="text-text-secondary hover:text-primary transition-colors">Revival Labour</a>
+                    <a href="matthew_ai_creators_academy.html" class="text-primary font-medium border-b-2 border-primary pb-1">AI Creators</a>
+                    <a href="teaching_archive.html" class="text-text-secondary hover:text-primary transition-colors">Teachings</a>
+                    <a href="live_connection_portal.html" class="text-text-secondary hover:text-primary transition-colors">Live Portal</a>
+                    <a href="kingdom_impact_gallery.html" class="text-text-secondary hover:text-primary transition-colors">Impact Gallery</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 rounded-lg hover:bg-surface transition-colors" onclick="toggleMobileMenu()">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="hidden md:hidden py-4 border-t border-border">
+                <div class="flex flex-col space-y-3">
+                    <a href="revival_landing_hub.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Home</a>
+                    <a href="youth_revival_labour_central.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Revival Labour</a>
+                    <a href="matthew_ai_creators_academy.html" class="text-primary font-medium px-2 py-1">AI Creators</a>
+                    <a href="teaching_archive.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Teachings</a>
+                    <a href="live_connection_portal.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Live Portal</a>
+                    <a href="kingdom_impact_gallery.html" class="text-text-secondary hover:text-primary transition-colors px-2 py-1">Impact Gallery</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Montage -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 bg-gradient-to-br from-accent/20 via-primary/30 to-secondary/40"></div>
+        
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="techGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                        <circle cx="10" cy="10" r="1" fill="white" opacity="0.3"/>
+                        <path d="M 20 0 L 0 0 0 20" fill="none" stroke="white" stroke-width="0.5" opacity="0.2"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#techGrid)"/>
+            </svg>
+        </div>
+
+        <!-- Video Montage Placeholder -->
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="w-full max-w-4xl mx-4 aspect-video rounded-3xl overflow-hidden bg-black/20 backdrop-blur-sm border border-white/20">
+                <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="AI Creators Academy - Students Creating Projects" class="w-full h-full object-cover opacity-60" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="w-20 h-20 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center cursor-pointer hover:bg-white/30 transition-all duration-300">
+                        <svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Content Overlay -->
+        <div class="relative z-10 text-center text-white max-w-4xl mx-4">
+            <div class="space-y-8">
+                <div class="space-y-4">
+                    <h1 class="font-headline text-4xl md:text-6xl font-bold leading-tight">
+                        Faith & Technology<br />
+                        <span class="text-accent">Aren't Opposites</span><br />
+                        —They're Allies
+                    </h1>
+                    <p class="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
+                        Master AI skills through biblical principles. Build kingdom businesses. Create digital ministry tools that transform lives.
+                    </p>
+                </div>
+
+                <!-- Stats Bar -->
+                <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-8 text-center">
+                    <div class="bg-white/10 backdrop-blur-md rounded-lg px-6 py-3 border border-white/20">
+                        <div class="text-2xl font-bold text-accent">423</div>
+                        <div class="text-sm text-white/80">Active Creators</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md rounded-lg px-6 py-3 border border-white/20">
+                        <div class="text-2xl font-bold text-accent">89</div>
+                        <div class="text-sm text-white/80">Projects Launched</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md rounded-lg px-6 py-3 border border-white/20">
+                        <div class="text-2xl font-bold text-accent">$127K</div>
+                        <div class="text-sm text-white/80">Revenue Generated</div>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="live_connection_portal.html" class="btn-accent px-8 py-4 text-lg font-cta font-semibold">
+                        Start Your AI Journey
+                    </a>
+                    <a href="#learning-tracks" class="bg-white/20 text-white px-8 py-4 rounded-lg font-cta font-semibold hover:bg-white/30 transition-all duration-300 border border-white/30">
+                        Explore Tracks
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce-gentle">
+            <svg class="w-6 h-6 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Learning Tracks Section -->
+    <section id="learning-tracks" class="section-padding bg-surface">
+        <div class="container-max">
+            <div class="text-center mb-16">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Four Transformative Learning Tracks
+                </h2>
+                <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                    Each track combines cutting-edge AI training with biblical wisdom, designed to equip you for kingdom impact in the digital age.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- AI Fundamentals for Believers -->
+                <div class="card bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/10 group hover:scale-105 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-headline text-xl font-bold text-primary">AI Fundamentals for Believers</h3>
+                                <p class="text-sm text-text-secondary">Foundation Track • 8 Weeks</p>
+                            </div>
+                        </div>
+                        
+                        <p class="text-text-secondary">
+                            Master the basics of artificial intelligence through a biblical worldview. Learn ethical AI development, understand machine learning principles, and discover how technology can serve God's kingdom.
+                        </p>
+
+                        <div class="space-y-3">
+                            <h4 class="font-semibold text-primary">Curriculum Highlights:</h4>
+                            <ul class="space-y-2 text-sm text-text-secondary">
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Biblical Ethics in AI Development</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Machine Learning Fundamentals</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>AI Tools for Ministry Applications</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Hands-on Project Development</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-4 border-t border-border">
+                            <div class="text-sm text-text-secondary">
+                                <span class="font-semibold text-primary">156</span> students enrolled
+                            </div>
+                            <a href="live_connection_portal.html" class="btn-primary">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Creative AI Applications -->
+                <div class="card bg-gradient-to-br from-accent/5 to-secondary/5 border border-accent/10 group hover:scale-105 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-16 h-16 bg-gradient-to-br from-accent to-accent-600 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c1.5 0 2.92-.33 4.2-.93L21 22l-1.07-4.8c.6-1.28.93-2.7.93-4.2 0-5.52-4.48-10-10-10zm3.5 6L12 10.5 8.5 8 12 5.5 15.5 8zM12 13.5L8.5 16 12 18.5 15.5 16 12 13.5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-headline text-xl font-bold text-primary">Creative AI Applications</h3>
+                                <p class="text-sm text-text-secondary">Creative Track • 10 Weeks</p>
+                            </div>
+                        </div>
+                        
+                        <p class="text-text-secondary">
+                            Unleash your creativity with AI-powered content generation. Learn to create compelling visuals, write engaging content, and develop multimedia resources for kingdom impact.
+                        </p>
+
+                        <div class="space-y-3">
+                            <h4 class="font-semibold text-primary">Curriculum Highlights:</h4>
+                            <ul class="space-y-2 text-sm text-text-secondary">
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>AI-Generated Visual Content</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Automated Content Writing</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Video & Audio Production</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Social Media Automation</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-4 border-t border-border">
+                            <div class="text-sm text-text-secondary">
+                                <span class="font-semibold text-primary">98</span> students enrolled
+                            </div>
+                            <a href="live_connection_portal.html" class="btn-accent">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kingdom Business Development -->
+                <div class="card bg-gradient-to-br from-secondary/5 to-primary/5 border border-secondary/10 group hover:scale-105 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-16 h-16 bg-gradient-to-br from-secondary to-primary rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-headline text-xl font-bold text-primary">Kingdom Business Development</h3>
+                                <p class="text-sm text-text-secondary">Business Track • 12 Weeks</p>
+                            </div>
+                        </div>
+                        
+                        <p class="text-text-secondary">
+                            Build profitable AI-powered businesses that advance God's kingdom. Learn market analysis, product development, and scaling strategies for sustainable kingdom entrepreneurship.
+                        </p>
+
+                        <div class="space-y-3">
+                            <h4 class="font-semibold text-primary">Curriculum Highlights:</h4>
+                            <ul class="space-y-2 text-sm text-text-secondary">
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>AI Business Model Design</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Market Research & Validation</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Revenue Generation Strategies</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Scaling & Investment Planning</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-4 border-t border-border">
+                            <div class="text-sm text-text-secondary">
+                                <span class="font-semibold text-primary">67</span> students enrolled
+                            </div>
+                            <a href="live_connection_portal.html" class="btn-secondary">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Digital Ministry Tools -->
+                <div class="card bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/10 group hover:scale-105 transition-all duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-headline text-xl font-bold text-primary">Digital Ministry Tools</h3>
+                                <p class="text-sm text-text-secondary">Ministry Track • 8 Weeks</p>
+                            </div>
+                        </div>
+                        
+                        <p class="text-text-secondary">
+                            Develop AI-powered tools that enhance ministry effectiveness. Create chatbots for discipleship, automated prayer systems, and digital platforms for community building.
+                        </p>
+
+                        <div class="space-y-3">
+                            <h4 class="font-semibold text-primary">Curriculum Highlights:</h4>
+                            <ul class="space-y-2 text-sm text-text-secondary">
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>AI-Powered Discipleship Bots</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Automated Prayer & Follow-up</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Community Management Systems</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                    <span>Digital Evangelism Platforms</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-4 border-t border-border">
+                            <div class="text-sm text-text-secondary">
+                                <span class="font-semibold text-primary">102</span> students enrolled
+                            </div>
+                            <a href="live_connection_portal.html" class="btn-primary">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Gallery -->
+    <section class="section-padding">
+        <div class="container-max">
+            <div class="text-center mb-16">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Student Success Showcase
+                </h2>
+                <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                    Real AI projects created by our community members—from Christian content tools to kingdom-focused business applications.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1: Prayer Assistant AI -->
+                <div class="card group hover:shadow-strong transition-all duration-300">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4 bg-gradient-to-br from-primary/10 to-accent/10">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Prayer Assistant AI Project" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-headline text-lg font-semibold text-primary">PrayerBot Assistant</h3>
+                            <span class="bg-success/10 text-success px-2 py-1 rounded text-xs font-medium">Live</span>
+                        </div>
+                        <p class="text-text-secondary text-sm">
+                            AI-powered prayer companion that provides personalized prayer suggestions, tracks prayer requests, and sends gentle reminders for consistent prayer life.
+                        </p>
+                        <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                            <span class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                                <span>1,247 users</span>
+                            </span>
+                            <span>• Sarah Chen</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs">Python</span>
+                            <span class="bg-accent/10 text-accent px-2 py-1 rounded text-xs">OpenAI</span>
+                            <span class="bg-secondary/10 text-secondary px-2 py-1 rounded text-xs">Telegram</span>
+                        </div>
+                        <a href="kingdom_impact_gallery.html" class="btn-primary w-full text-sm">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Scripture Study AI -->
+                <div class="card group hover:shadow-strong transition-all duration-300">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4 bg-gradient-to-br from-accent/10 to-secondary/10">
+                        <img src="https://images.pixabay.com/photo/2017/05/10/19/29/bible-2301462_1280.jpg" alt="Scripture Study AI Project" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-headline text-lg font-semibold text-primary">BibleStudy AI</h3>
+                            <span class="bg-accent/10 text-accent px-2 py-1 rounded text-xs font-medium">Featured</span>
+                        </div>
+                        <p class="text-text-secondary text-sm">
+                            Intelligent Bible study companion that generates discussion questions, provides historical context, and creates personalized study plans based on spiritual growth goals.
+                        </p>
+                        <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                            <span class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                                <span>856 users</span>
+                            </span>
+                            <span>• David Okafor</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs">React</span>
+                            <span class="bg-accent/10 text-accent px-2 py-1 rounded text-xs">GPT-4</span>
+                            <span class="bg-secondary/10 text-secondary px-2 py-1 rounded text-xs">Firebase</span>
+                        </div>
+                        <a href="kingdom_impact_gallery.html" class="btn-accent w-full text-sm">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Ministry Content Generator -->
+                <div class="card group hover:shadow-strong transition-all duration-300">
+                    <div class="aspect-video rounded-xl overflow-hidden mb-4 bg-gradient-to-br from-secondary/10 to-primary/10">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Ministry Content Generator Project" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-headline text-lg font-semibold text-primary">ContentFlow Ministry</h3>
+                            <span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs font-medium">$8K/mo</span>
+                        </div>
+                        <p class="text-text-secondary text-sm">
+                            Automated content creation platform for churches and ministries. Generates social media posts, sermon outlines, and devotional content while maintaining theological accuracy.
+                        </p>
+                        <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                            <span class="flex items-center space-x-1">
+                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                                <span>234 churches</span>
+                            </span>
+                            <span>• Grace Adebayo</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs">Next.js</span>
+                            <span class="bg-accent/10 text-accent px-2 py-1 rounded text-xs">Claude</span>
+                            <span class="bg-secondary/10 text-secondary px-2 py-1 rounded text-xs">Stripe</span>
+                        </div>
+                        <a href="kingdom_impact_gallery.html" class="btn-secondary w-full text-sm">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="kingdom_impact_gallery.html" class="btn-primary px-8 py-4">
+                    View All Projects
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Methodology -->
+    <section class="section-padding bg-surface">
+        <div class="container-max">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Content -->
+                <div class="space-y-8">
+                    <div>
+                        <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                            Biblical Principles Meet Cutting-Edge Technology
+                        </h2>
+                        <p class="text-lg text-text-secondary">
+                            Our unique methodology integrates timeless biblical wisdom with modern AI development, creating ethical innovators who build technology that serves God's kingdom.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- Principle 1 -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-headline text-lg font-semibold text-primary mb-2">Stewardship-Driven Development</h3>
+                                <p class="text-text-secondary">Every line of code written with the understanding that technology is a gift to be stewarded for kingdom advancement and human flourishing.</p>
+                            </div>
+                        </div>
+
+                        <!-- Principle 2 -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-gradient-to-br from-accent to-accent-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-headline text-lg font-semibold text-primary mb-2">Wisdom-Centered Learning</h3>
+                                <p class="text-text-secondary">Technical skills are taught alongside biblical wisdom, ensuring graduates develop both competence and character in their AI journey.</p>
+                            </div>
+                        </div>
+
+                        <!-- Principle 3 -->
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-gradient-to-br from-secondary to-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-headline text-lg font-semibold text-primary mb-2">Community-Powered Growth</h3>
+                                <p class="text-text-secondary">Learning happens in community through peer collaboration, mentorship relationships, and shared project development that mirrors biblical fellowship.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6">
+                        <a href="teaching_archive.html" class="btn-accent px-8 py-4">
+                            Explore Our Methodology
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Visual -->
+                <div class="relative">
+                    <div class="aspect-square rounded-3xl overflow-hidden bg-gradient-to-br from-primary/10 to-accent/10">
+                        <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Biblical AI Development Methodology" class="w-full h-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    
+                    <!-- Floating Quote -->
+                    <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-6 shadow-strong max-w-sm">
+                        <blockquote class="text-text-secondary italic text-sm">
+                            "Technology without wisdom is dangerous. Wisdom without technology is limited. Together, they transform the world."
+                        </blockquote>
+                        <cite class="text-primary font-semibold text-sm mt-2 block">— Matthew Folawe</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Showcase -->
+    <section class="section-padding">
+        <div class="container-max">
+            <div class="text-center mb-16">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Thriving Creator Community
+                </h2>
+                <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                    Join hundreds of believers collaborating on AI projects, sharing knowledge, and building kingdom-focused solutions together.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Community Stats & Features -->
+                <div class="space-y-8">
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">423</div>
+                            <div class="text-text-secondary">Active Creators</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-accent mb-2">89</div>
+                            <div class="text-text-secondary">Projects Launched</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-secondary mb-2">156</div>
+                            <div class="text-text-secondary">Weekly Sessions</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-success mb-2">$127K</div>
+                            <div class="text-text-secondary">Revenue Generated</div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <h3 class="font-headline text-xl font-semibold text-primary">Community Features:</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <span class="text-text-secondary">24/7 Telegram support and collaboration</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <span class="text-text-secondary">Weekly live coding sessions with Matthew</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <span class="text-text-secondary">Peer mentorship and project partnerships</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <span class="text-text-secondary">Resource sharing and template library</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <span class="text-text-secondary">Monthly showcase and feedback sessions</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://t.me/matthewfolawe" class="btn-primary flex items-center justify-center space-x-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                            <span>Join Telegram</span>
+                        </a>
+                        <a href="live_connection_portal.html" class="btn-accent">
+                            Attend Live Session
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Community Testimonials -->
+                <div class="space-y-6">
+                    <div class="card bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/10">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Grace Adebayo" class="w-12 h-12 rounded-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div>
+                                <h4 class="font-semibold text-primary">Grace Adebayo</h4>
+                                <p class="text-sm text-text-secondary">ContentFlow Ministry Founder</p>
+                            </div>
+                        </div>
+                        <blockquote class="text-text-secondary italic">
+                            "The community support here is incredible. I went from knowing nothing about AI to launching a profitable ministry tool in 6 months. The biblical foundation makes all the difference."
+                        </blockquote>
+                    </div>
+
+                    <div class="card bg-gradient-to-br from-accent/5 to-secondary/5 border border-accent/10">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg" alt="David Okafor" class="w-12 h-12 rounded-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div>
+                                <h4 class="font-semibold text-primary">David Okafor</h4>
+                                <p class="text-sm text-text-secondary">BibleStudy AI Creator</p>
+                            </div>
+                        </div>
+                        <blockquote class="text-text-secondary italic">
+                            "Matthew's approach to integrating faith and technology opened my eyes to possibilities I never imagined. My AI Bible study tool now serves hundreds of believers worldwide."
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resource Vault -->
+    <section class="section-padding bg-surface">
+        <div class="container-max">
+            <div class="text-center mb-16">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">
+                    Resource Vault
+                </h2>
+                <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                    Access comprehensive guides, templates, and course materials designed to accelerate your AI learning journey with clear progression paths.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Beginner Resources -->
+                <div class="card text-center group hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-headline text-lg font-semibold text-primary mb-2">Beginner Guides</h3>
+                    <p class="text-text-secondary text-sm mb-4">Step-by-step tutorials for AI newcomers with biblical foundations</p>
+                    <div class="text-xs text-text-secondary mb-4">12 Resources • PDF & Video</div>
+                    <a href="https://drive.google.com/drive/folders/matthewfolawe" class="btn-primary w-full text-sm">Download Free</a>
+                </div>
+
+                <!-- Code Templates -->
+                <div class="card text-center group hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-accent to-accent-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0L19.2 12l-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-headline text-lg font-semibold text-primary mb-2">Code Templates</h3>
+                    <p class="text-text-secondary text-sm mb-4">Ready-to-use code snippets for common AI applications</p>
+                    <div class="text-xs text-text-secondary mb-4">25 Templates • Python & JS</div>
+                    <a href="https://drive.google.com/drive/folders/matthewfolawe" class="btn-accent w-full text-sm">Access Library</a>
+                </div>
+
+                <!-- Project Blueprints -->
+                <div class="card text-center group hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-secondary to-primary rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-headline text-lg font-semibold text-primary mb-2">Project Blueprints</h3>
+                    <p class="text-text-secondary text-sm mb-4">Complete project plans with technical specifications</p>
+                    <div class="text-xs text-text-secondary mb-4">8 Blueprints • Detailed Plans</div>
+                    <a href="https://drive.google.com/drive/folders/matthewfolawe" class="btn-secondary w-full text-sm">Get Blueprints</a>
+                </div>
+
+                <!-- Advanced Courses -->
+                <div class="card text-center group hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-headline text-lg font-semibold text-primary mb-2">Advanced Courses</h3>
+                    <p class="text-text-secondary text-sm mb-4">Deep-dive courses for experienced developers</p>
+                    <div class="text-xs text-text-secondary mb-4">4 Courses • Premium Content</div>
+                    <a href="live_connection_portal.html" class="btn-primary w-full text-sm">Enroll Now</a>
+                </div>
+            </div>
+
+            <!-- Progression Path -->
+            <div class="mt-16">
+                <h3 class="font-headline text-2xl font-bold text-primary text-center mb-8">Your Learning Progression Path</h3>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-8">
+                    <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-base">
+                        <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center text-white font-bold text-sm">1</div>
+                        <span class="font-medium text-primary">Foundation</span>
+                    </div>
+                    <svg class="w-6 h-6 text-text-secondary transform md:rotate-0 rotate-90" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+                    </svg>
+                    <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-base">
+                        <div class="w-8 h-8 bg-accent rounded-full flex items-center justify-center text-primary font-bold text-sm">2</div>
+                        <span class="font-medium text-primary">Specialization</span>
+                    </div>
+                    <svg class="w-6 h-6 text-text-secondary transform md:rotate-0 rotate-90" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+                    </svg>
+                    <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-base">
+                        <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center text-white font-bold text-sm">3</div>
+                        <span class="font-medium text-primary">Implementation</span>
+                    </div>
+                    <svg class="w-6 h-6 text-text-secondary transform md:rotate-0 rotate-90" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+                    </svg>
+                    <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-base">
+                        <div class="w-8 h-8 bg-success rounded-full flex items-center justify-center text-white font-bold text-sm">4</div>
+                        <span class="font-medium text-primary">Mastery</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section-padding bg-gradient-to-br from-primary via-secondary to-primary-800 text-white">
+        <div class="container-max text-center">
+            <div class="max-w-4xl mx-auto space-y-8">
+                <h2 class="font-headline text-3xl md:text-5xl font-bold">
+                    Ready to Bridge Faith & Innovation?
+                </h2>
+                <p class="text-xl text-white/90">
+                    Join hundreds of believers who are mastering AI skills through biblical principles and building kingdom-focused solutions that transform lives.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                    <a href="live_connection_portal.html" class="btn-accent px-8 py-4 text-lg font-cta font-semibold">
+                        Start Your AI Journey Today
+                    </a>
+                    <a href="https://t.me/matthewfolawe" class="bg-white/20 text-white px-8 py-4 rounded-lg font-cta font-semibold hover:bg-white/30 transition-all duration-300 border border-white/30 flex items-center space-x-2">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                        <span>Join Community</span>
+                    </a>
+                </div>
+
+                <div class="pt-8 text-white/80 text-sm">
+                    <p>No experience required • Biblical foundation included • Community support guaranteed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white section-padding">
+        <div class="container-max">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <!-- Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-accent rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline text-lg font-bold">Matthew Folawe</h3>
+                            <p class="text-sm text-white/80">Ministry</p>
+                        </div>
+                    </div>
+                    <p class="text-white/80 text-sm">
+                        Where Revival meets Revolution. Bridging ancient anointing with modern impact for the next generation.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <div class="space-y-2 text-sm">
+                        <a href="revival_landing_hub.html" class="text-white/80 hover:text-accent transition-colors block">Home</a>
+                        <a href="youth_revival_labour_central.html" class="text-white/80 hover:text-accent transition-colors block">Revival Labour</a>
+                        <a href="matthew_ai_creators_academy.html" class="text-white/80 hover:text-accent transition-colors block">AI Creators</a>
+                        <a href="teaching_archive.html" class="text-white/80 hover:text-accent transition-colors block">Teachings</a>
+                    </div>
+                </div>
+
+                <!-- Community -->
+                <div>
+                    <h4 class="font-semibold mb-4">Community</h4>
+                    <div class="space-y-2 text-sm">
+                        <a href="https://t.me/matthewfolawe" class="text-white/80 hover:text-accent transition-colors block">Telegram</a>
+                        <a href="https://whatsapp.com/channel/matthewfolawe" class="text-white/80 hover:text-accent transition-colors block">WhatsApp</a>
+                        <a href="live_connection_portal.html" class="text-white/80 hover:text-accent transition-colors block">Live Portal</a>
+                        <a href="kingdom_impact_gallery.html" class="text-white/80 hover:text-accent transition-colors block">Impact Gallery</a>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <div class="space-y-2 text-sm">
+                        <p class="text-white/80">Email: hello@matthewfolawe.com</p>
+                        <p class="text-white/80">Phone: +234 (0) 123 456 7890</p>
+                        <div class="flex space-x-3 mt-4">
+                            <a href="https://instagram.com/matthewfolawe" class="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                            <a href="https://youtube.com/@matthewfolawe" class="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent hover:text-primary transition-colors">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 pt-8 text-center">
+                <p class="text-white/60 text-sm">
+                    © 2025 Matthew Folawe Ministry. All Rights Reserved. | Faith meets Innovation
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card, section').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Project gallery interactions
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
