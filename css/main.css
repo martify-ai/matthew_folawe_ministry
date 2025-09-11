@@ -2278,6 +2278,10 @@ h1, h2, h3, h4, h5, h6 {
   color: rgb(255 255 255 / 0.9);
 }
 
+.text-accent\/90{
+  color: rgb(255 209 102 / 0.9);
+}
+
 .opacity-10{
   opacity: 0.1;
 }
@@ -2675,6 +2679,11 @@ h1, h2, h3, h4, h5, h6 {
   .md\:text-base{
     font-size: 1rem;
     line-height: 1.5rem;
+  }
+
+  .md\:text-xl{
+    font-size: 1.25rem;
+    line-height: 1.75rem;
   }
 }
 
